@@ -33,5 +33,6 @@ The `--recursive` part is **critical** so that it also includes the theme/templa
 ### 3. Live-view
 You can live-view changes with a locally-served site via
 ```bash
+cd therkildsen-lab.github.io
 zola serve
 ```
