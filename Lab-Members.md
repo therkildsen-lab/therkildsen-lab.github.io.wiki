@@ -15,8 +15,7 @@ blurb = "some text here."
 +++
 ```
 All the sections are mandatory, except `link`, which is optional. All images need to go into `/static/images/`, but referenced
-as `/images/file.extension`. Make sur# Whether to automatically compile all Sass files in the sass directory
-e the `position` is set to one of the recognized phrases:
+as `/images/file.extension`. Make sure the `position` is set to one of the recognized phrases:
 - `"Postdoctoral Scholar"`
 - `"PhD Candidate"`
 - `"PhD Student"`
