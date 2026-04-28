@@ -1,6 +1,9 @@
 For spot-fixes, it would be simple to edit the repo directly (e.g. be logged into GitHub and press the `.` key on the repo), but for more involved editing, the preferred way to
 edit this website would be making changes and viewing the live edits using `zola` on your system. 
 
+## Word of caution
+Unless you're confident about your understanding of the website structure, you typically won't need/want to modify any of the `_index.md` files.
+
 ## 1. Install zola
 ### macOS
 ```bash
