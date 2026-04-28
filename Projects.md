@@ -1,4 +1,4 @@
-Projects are templated to be similar to blog posts, but they function somewhat differently. All projects need frontmatter at the top of the page like so:
+Projects are templated to be similar to blog posts, but they function somewhat differently. Project descriptions live in `content/projects`. All projects need frontmatter at the top of the page like so:
 ```
 +++
 date = "2020-01-09 05:20:35"
