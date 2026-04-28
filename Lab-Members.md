@@ -8,18 +8,19 @@ Each persons information is stored in a separate markdown file. A lab members' p
 +++
 [extra]
 name = "Their Name"
-position = "Ph.D. Candidate"
+position = "PhD Candidate"
 image = "/images/file.jpg"
 link = "https://www..."
 blurb = "some text here."
 +++
 ```
 All the sections are mandatory, except `link`, which is optional. All images need to go into `/static/images/`, but referenced
-as `/images/file.extension`. Make sure the `position` is set to one of the recognized phrases:
+as `/images/file.extension`. Make sur# Whether to automatically compile all Sass files in the sass directory
+e the `position` is set to one of the recognized phrases:
 - `"Postdoctoral Scholar"`
-- `"Ph. D. Candidate"`
-- `"Ph. D. Student"`
-- `"Masters Student"`
+- `"PhD Candidate"`
+- `"PhD Student"`
+- `"MS Student"`
 - etc...
 
 
@@ -42,10 +43,13 @@ There is a custom page template `templates/personnel.html` that effectively gove
 // prints section of personnel pages that have `position` = "Postdoctoral Scholar"
 
 < loops through personnel/current >
-// prints section of personnel pages that have `position` = "Ph.D. Candidate"
+// prints section of personnel pages that have `position` = "PhD Candidate"
 
 < loops through personnel/current >
-// prints section of personnel pages that have `position` = "Ph.D. Student"
+// prints section of personnel pages that have `position` = "PhD Student"
+
+< loops through personnel/current >
+// prints section of personnel pages that have `position` = "MS Student"
 
 // more sections can be added. This way it preserves a natural "heirarchy" of postdoc>candidates>students
 
