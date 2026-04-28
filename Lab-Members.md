@@ -39,7 +39,7 @@ title = "People of the Lab"
 ```
 
 ## Members' Pages
-To add a member, you need to create an `{name}.md` file for them in either `personnel/current` or `personnel/former`. A lab members'
+To add a member, you need to create an `{name}.md` file for them in either `content/personnel/current` or `content/personnel/former`. A lab members'
 page **must** take on the format:
 ```
 +++
@@ -54,10 +54,10 @@ blurb = "some text here."
 That's it! All the sections are mandatory, except `link`, which is optional. All images need to go into `/static/images/`, but referenced
 as `/images/file.extension`. Make sure the `position` is set to one of the recognized phrases:
 - `"Postdoctoral Scholar"`
-- `"Ph. D. Candidate"
-- `"Ph. D. Student"
-- `"Masters Student"
+- `"Ph. D. Candidate"`
+- `"Ph. D. Student"`
+- `"Masters Student"`
 - etc...
 
-## Why this is "easy"
+## Why do this?
 Frankly, all you need to do is create a new personnel page like described above and put it either in `content/personnel/current` or `content/personnel/former` and everything else happens automatically at built time. When someone leaves the lab, it should be as simple as moving their `.md` file from `current/` into `former/`.
