@@ -1,5 +1,3 @@
-
-## Local edits with live view
 For spot-fixes, it would be simple to edit the repo directly (e.g. be logged into GitHub and press the `.` key on the repo), but for more involved editing, the preferred way to
 edit this website would be making changes and viewing the live edits using `zola` on your system. 
 
