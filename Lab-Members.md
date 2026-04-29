@@ -55,7 +55,7 @@ There is a custom page template `templates/personnel.html` that effectively gove
 
 // more sections can be added. This way it preserves a natural "heirarchy" of postdoc>candidates>students
 
-{ section break "Previous Members" }
+{ section break "Lab Alumni" }
 
 < loops through personnel/former >
 // prints all personnel in there, regardless of `position`
