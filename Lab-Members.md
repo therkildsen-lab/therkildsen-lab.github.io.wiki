@@ -16,7 +16,7 @@ blurb = "some text here."
 ```
 All the sections are mandatory, except `link`, which is optional. All images need to go into `/static/images/`, but referenced
 as `/images/file.extension`. Make sure the `position` is set to one of the recognized phrases:
-- `"Postdoctoral Scholar"`
+- `"Postdoc"`
 - `"PhD Candidate"`
 - `"PhD Student"`
 - `"MS Student"`
@@ -24,10 +24,13 @@ as `/images/file.extension`. Make sure the `position` is set to one of the recog
 
 
 ## Adding a Member
-All you need to do is create a new personnel page like described above (e.g. `BonJovi.md`) and put it either in `content/personnel/current` or `content/personnel/former` and everything else happens automatically at built time.
+All you need to do is create a new personnel page like described above (e.g. `BonJovi.md`) and put it either in `content/personnel/current` or `content/personnel/alumni` and everything else happens automatically at built time.
+- **only use lowercase kebab-case when naming files**, as this is a necessary quirk of being able to parse personnel files when linking involvement in Projects
+  - `bon-jovi.md` is valid
+  - `bon_jovi.md` is **invalid**
 
 ## A Member moves on
-When someone leaves the lab, it should be as simple as moving their `.md` file from `current/` into `former/`.
+When someone leaves the lab, it should be as simple as moving their `.md` file from `current/` into `alumni/`.
 
 ## Advanced Details
 There is a custom page template `templates/personnel.html` that effectively governs/creates the `People` page seen on the website. It does so by looping through the markdown files in
@@ -39,7 +42,7 @@ There is a custom page template `templates/personnel.html` that effectively gove
 { section break "Current Members" }
 
 < loops through personnel/current >
-// prints section of personnel pages that have `position` = "Postdoctoral Scholar"
+// prints section of personnel pages that have `position` = "Postdoc
 
 < loops through personnel/current >
 // prints section of personnel pages that have `position` = "PhD Candidate"
