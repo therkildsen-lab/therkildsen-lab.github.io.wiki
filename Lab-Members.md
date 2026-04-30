@@ -32,6 +32,9 @@ All you need to do is create a new personnel page like described above (e.g. `bo
 ## A Member moves on
 When someone leaves the lab, it should be as simple as moving their `.md` file from `current/` into `alumni/`.
 
+## Images
+Please include an image for new lab members. They **render best when cropped to a 1:1 (square) ratio**, otherwise it somewhat messes up the alignment.
+
 ## Advanced Details
 There is a custom page template `templates/personnel.html` that effectively governs/creates the `People` page seen on the website. It does so by looping through the markdown files in
 `content/personnel`. The structure is as such:
