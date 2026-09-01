@@ -11,8 +11,9 @@ name = "Their Name"
 position = "PhD Candidate"
 image = "/images/file.jpg"
 link = "https://www..."
-blurb = "some text here."
 +++
+Blurb text here
+
 ```
 All the sections are mandatory, except `link`, which is optional. All images need to go into `/static/images/`, but referenced
 as `/images/file.extension`. Make sure the `position` is set to one of the recognized phrases:
@@ -48,15 +49,9 @@ There is a custom page template `templates/personnel.html` that effectively gove
 // prints section of personnel pages that have `position` = "Postdoc
 
 < loops through personnel/current >
-// prints section of personnel pages that have `position` = "PhD Candidate"
+// prints section of personnel pages that have `position` = "PhD|MS Student|Candidate"
 
-< loops through personnel/current >
-// prints section of personnel pages that have `position` = "PhD Student"
-
-< loops through personnel/current >
-// prints section of personnel pages that have `position` = "MS Student"
-
-// more sections can be added. This way it preserves a natural "heirarchy" of postdoc>candidates>students
+// more sections can be added. This way it preserves a natural "heirarchy" of postdoc>students
 
 { section break "Lab Alumni" }
 
