@@ -2,8 +2,9 @@
 Unless you're confident about your understanding of the website structure, you typically won't need/want to modify any of the `_index.md` files.
 
 ## Spot-Fixes
-For smaller edits, it would be simple to edit the repo directly (e.g. be logged into GitHub and press the `.` key on the repo),
-but for more involved editing, the preferred way to edit this website would be making changes and viewing the live edits using
+For smaller edits, it would be simple to edit the repo directly (e.g. be logged into GitHub and press the `.` key on the repo).
+That's a short-cut for using VScode online in a repository. You could achieve the same by replacing the `github.com` part of the
+URL with `github.dev`. For more involved editing, the preferred way to edit this website would be making changes and viewing the live edits using
 `zola` on your system. 
 
 ## Local Editing
